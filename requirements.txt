@@ -1,0 +1,22 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+streamlit>=1.29.0
+python-dotenv>=1.0.0
+
+# LangChain - Updated for modern API (v0.1+)
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+
+# Support for local LLMs (Ollama)
+langchain-ollama>=0.0.1
+
+# UI Framework
+streamlit-plotly-events>=0.0.6
+streamlit-aggrid>=0.3.0
